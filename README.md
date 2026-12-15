@@ -24,7 +24,7 @@ All code here is written for this repository and uses generic sample data.
 
 ## Run the tests
 
-Node.js 20 or later, no dependencies:
+Start locally with Node.js 20 or later. No Salesforce login or npm dependencies are needed for these tests:
 
 ```sh
 node --test
@@ -56,8 +56,10 @@ agent actions on the topic.
 
 ## License
 
-LICENSE: owner to choose (MIT suggested).
+Licensed under the [MIT License](LICENSE).
 
 ---
 
 Gary Strahle — Salesforce Agentforce architect, San Diego
+
+Explore the [Tidal Swing open-source library](https://github.com/tidalswing).
