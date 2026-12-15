@@ -1,3 +1,5 @@
+<img src=".github/branding/tidal-swing-wave.png" alt="Tidal Swing wave" width="80" height="80">
+
 # agentforce-field-patterns
 
 Small, tested examples of patterns I use when putting LLM agents in front of
