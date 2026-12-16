@@ -54,6 +54,10 @@ agent actions on the topic.
 - The approval gate keeps state in memory. A real deployment stores proposals in
   a database so approvals survive restarts.
 
+## How it fits with Quotient
+
+Use the examples on their own to test how Salesforce and Node.js actions handle untrusted inputs. Teams building with the optional paid [Quotient](https://quotient.technology/) harness can use the same patterns as implementation references. No integration is bundled.
+
 ## License
 
 Licensed under the [MIT License](LICENSE).
